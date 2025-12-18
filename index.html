@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <style>
+        * { box-sizing: border-box; }
+        body, html {
+            margin: 0;
+            padding: 0;
+            height: 100%;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            overflow: hidden;
+            background-color: #000;
+        }
+
+        /* --- SLIDE 1 --- */
+        #slide1 {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+            z-index: 10;
+            position: relative;
+        }
+
+        .neon-text {
+            font-size: 3.5rem;
+            color: #ff69b4;
+            text-transform: uppercase;
+            text-shadow: 0 0 10px #ff69b4, 0 0 20px #ff69b4, 0 0 40px #ff1493, 0 0 80px #ff1493;
+            animation: glow 1.5s ease-in-out infinite alternate;
+            margin-bottom: 30px;
+        }
+
+        @keyframes glow {
+            from { opacity: 0.8; text-shadow: 0 0 10px #ff69b4, 0 0 20px #ff1493; }
+            to { opacity: 1; text-shadow: 0 0 20px #ff69b4, 0 0 40px #ff1493, 0 0 80px #ff1493; }
+        }
+
+        .btn-action {
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+            border-
